@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VentaFácil Online - Tu Tienda Digital</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <h2>Ventafácil Online</h2>
+        </div>
+        <div class="menu-toggle" id="mobile-menu-btn">☰</div>
+        <nav class="nav" id="nav-menu">
+            <a href="#contacto">Contacto</a>
+            <a href="#">Funciones</a>
+            <a href="#">Precios</a>
+            <a href="#">Registro</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <section class="hero-image">
+            <div class="form-container">
+                <h3>Registra tu tienda</h3>
+                <form id="register-form" class="form-layout" onsubmit="return false;" novalidate>
+                    <div class="form-group">
+                        <label for="reg-negocio">Nombre del negocio</label>
+                        <input type="text" id="reg-negocio" class="form-control" placeholder="Ej. boutique spa" required>
+                        <span class="error-message">nombre del negocio obligatorio</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-correo">Correo electrónico</label>
+                        <input type="email" id="reg-correo" class="form-control" placeholder="Ej. boutique@gmail.com" required>
+                        <span class="error-message">correo electrónico obligatorio</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reg-pass">Contraseña</label>
+                        <input type="password" id="reg-pass" class="form-control" placeholder="Ej. boutique123" required>
+                        <span class="error-message">contraseña obligatoria</span>
+                    </div>
+
+                    <button type="submit" class="primary-btn">Registrar mi tienda</button>
+                </form>
+                <div class="success-box">
+                    ¡Registro exitoso! Tu catálogo está listo
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="section contacto" id="contacto">
+        <div class="form-contacto-wrapper">
+            <div class="form-container">
+                <h3>Contacto</h3>
+                <p class="form-subtext">Envía tu consulta</p>
+                <form id="contact-form" class="form-layout" onsubmit="return false;" novalidate>
+                    <div class="form-group">
+                        <label for="contact-correo">Correo electrónico</label>
+                        <input type="email" id="contact-correo" class="form-control" placeholder="tu-correo@dominio.com" required>
+                        <span class="error-message">Por favor, introduce un correo electrónico válido</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-msg">Mensaje / Consulta</label>
+                        <textarea id="contact-msg" class="form-control textarea-control" placeholder="Escribe tu mensaje..." required></textarea>
+                        <span class="error-message">El mensaje no puede estar vacío</span>
+                    </div>
+
+                    <button type="submit" class="primary-btn" id="btn-submit-contacto">Enviar Mensaje</button>
+                </form>
+                <div class="success-box">
+                    Gracias, te responderemos en breve
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 - VentaFácil Online | IHC y Tecnologías Móviles</p>
+    </footer>
+
+</body>
+</html>
